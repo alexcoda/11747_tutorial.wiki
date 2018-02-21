@@ -3,6 +3,6 @@
 - [ ] train in epochs like normal freaking people (@coda)
 - [ ] generation
 - [ ] LSTMs (BiLSTMs) (@andrew)
-- [ ] mini-batching (@liz)
+- [ ] mini-batching (@coda)
 - [ ] attention
 - [ ] move all tuneable params to main.py or pass in a param file
