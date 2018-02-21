@@ -7,3 +7,4 @@
 - [ ] mini-batching (@coda)
 - [ ] attention
 - [ ] move all tuneable params to main.py or pass in a param file
+- [ ] logging
