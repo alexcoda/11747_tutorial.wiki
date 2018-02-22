@@ -1,4 +1,4 @@
-- [ ] init code rewrite
+- [ ] init code rewrite (@liz)
 - [ ] related work write-up section (@liz, @andrew)
 - [ ] preprocessing: prepare actual IWSLT data (@liz)
 - [ ] train in epochs like normal freaking people (@coda)
