@@ -3,6 +3,8 @@
 - [ ] preprocessing: prepare actual IWSLT data (@liz)
 - [ ] train in epochs like normal freaking people (@coda)
 - [ ] generation
+  - [ ] dev/test sets
+  - [ ] evaluation: ppl, BLEU
 - [ ] LSTMs (BiLSTMs) (@andrew)
 - [ ] mini-batching (@coda)
 - [ ] attention
