@@ -6,6 +6,9 @@
   - [ ] dev/test sets
   - [ ] evaluation: ppl, BLEU
 - [x] LSTMs (BiLSTMs)
+- [ ] checkpointing
+----------------------------
+would be nice for A1, but not necessary:
 - [ ] mini-batching (@coda)
 - [ ] attention
 - [ ] move all tuneable params to main.py or pass in a param file
