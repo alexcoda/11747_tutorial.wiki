@@ -1,11 +1,11 @@
 - [ ] init code rewrite (@liz)
 - [ ] related work write-up section (@liz, @andrew)
 - [ ] preprocessing: prepare actual IWSLT data (@liz)
-- [x] train in epochs like normal freaking people (@coda)
+- [x] train in epochs like normal freaking people
 - [ ] generation
   - [ ] dev/test sets
   - [ ] evaluation: ppl, BLEU
-- [ ] LSTMs (BiLSTMs) (@andrew)
+- [x] LSTMs (BiLSTMs)
 - [ ] mini-batching (@coda)
 - [ ] attention
 - [ ] move all tuneable params to main.py or pass in a param file
